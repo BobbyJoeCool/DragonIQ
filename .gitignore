@@ -1,0 +1,45 @@
+# Private notes and agent instructions (never committed)
+CLAUDE.md
+.claude/
+DevNotes/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+config/*.local.yaml
+
+# Local data: database, backups, imported non-SRD content
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js and build output
+.next/
+out/
+build/
+dist/
+next-env.d.ts
+*.tsbuildinfo
+
+# Tests and coverage
+coverage/
+playwright-report/
+test-results/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS and editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
